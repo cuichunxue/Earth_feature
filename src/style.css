@@ -56,6 +56,14 @@ body {
   opacity: 0.9;
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
 }
+.title .terms {
+  display: inline-block;
+  padding: 6px 0;
+  color: #fff;
+  font-size: 12px;
+  opacity: 0.8;
+  pointer-events: auto;
+}
 
 /* ---------- 「みつけた」バッジ ---------- */
 .badge {
@@ -462,5 +470,14 @@ body {
   body.sheet-open #lang,
   body.sheet-open .badge {
     visibility: hidden;
+  }
+}
+
+/* 横に広い画面では、地球に重ならない左下に置く */
+@media (min-width: 700px) {
+  .title .terms {
+    position: fixed;
+    left: 14px;
+    bottom: max(10px, env(safe-area-inset-bottom));
   }
 }

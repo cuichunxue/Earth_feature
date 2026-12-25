@@ -33,6 +33,7 @@ const STRINGS = {
   backToCountry: { ja: '国のカードへ', en: 'Back to country', ko: '나라 카드로', zh: '返回国家' },
   found: { ja: 'みつけた', en: 'Found', ko: '발견', zh: '发现' },
   newFind: { ja: 'あたらしく はっけん！', en: 'New discovery!', ko: '새로운 발견!', zh: '新发现！' },
+  terms: { ja: '利用条件', en: 'Terms', ko: '이용 조건', zh: '使用条款' },
   ocean: { ja: '海', en: 'Ocean', ko: '바다', zh: '海洋' },
 } satisfies Record<string, Record<Lang, string>>;
 
